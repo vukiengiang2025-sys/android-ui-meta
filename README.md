@@ -4,7 +4,7 @@
 
 ### 🌐 [**Mở trang duyệt trực quan** → search · filter · sort](https://vukiengiang2025-sys.github.io/android-ui-meta/)
 
-📊 **150** thư viện · 🕐 Cập nhật: `2026-12-17 08:09 UTC`
+📊 **150** thư viện · 🕐 Cập nhật: `2026-12-18 07:52 UTC`
 
 ---
 
@@ -26,17 +26,17 @@
 
 | Repository | ⭐ Stars | Trạng thái | Mô tả |
 |---|---:|---:|---|
-| [CymChad/BaseRecyclerViewAdapterHelper](https://github.com/CymChad/BaseRecyclerViewAdapterHelper) | 24,543 | 🟢 | BRVAH:Powerful and flexible RecyclerAdapter |
-| [wasabeef/recyclerview-animators](https://github.com/wasabeef/recyclerview-animators) | 11,524 | 🔴 | An Android Animation library which easily add itemanimator to RecyclerView items. |
+| [CymChad/BaseRecyclerViewAdapterHelper](https://github.com/CymChad/BaseRecyclerViewAdapterHelper) | 24,542 | 🟢 | BRVAH:Powerful and flexible RecyclerAdapter |
+| [wasabeef/recyclerview-animators](https://github.com/wasabeef/recyclerview-animators) | 11,523 | 🔴 | An Android Animation library which easily add itemanimator to RecyclerView items. |
 | [Freelander/Android_Data](https://github.com/Freelander/Android_Data) | 8,969 | 🔴 | Some Android learning materials, hoping to help you learn Android development. |
-| [yarolegovich/DiscreteScrollView](https://github.com/yarolegovich/DiscreteScrollView) | 5,761 | 🔴 | A scrollable list of items that centers the current element and provides easy-to-use APIs for cool item animations. |
+| [yarolegovich/DiscreteScrollView](https://github.com/yarolegovich/DiscreteScrollView) | 5,760 | 🔴 | A scrollable list of items that centers the current element and provides easy-to-use APIs for cool item animations. |
 | [robinhood/ticker](https://github.com/robinhood/ticker) | 4,375 | 🔴 | An Android text view with scrolling text change animation |
 | [ethanhua/Skeleton](https://github.com/ethanhua/Skeleton) | 3,710 | 🔴 | A library provides an easy way to show skeleton loading view like Facebook and Alipay |
 | [OCNYang/Android-Animation-Set](https://github.com/OCNYang/Android-Animation-Set) | 3,128 | 🔴 | :books: Android 所有动画系列详尽教程。          Explain all animations in Android.  |
 | [ZieIony/Carbon](https://github.com/ZieIony/Carbon) | 3,017 | ⚫ | Material Design implementation for Android 4.0+. Shadows, ripples, vectors, fonts, animations, widgets, rounded corners ... |
 | [mxn21/FlowingDrawer](https://github.com/mxn21/FlowingDrawer) | 2,539 | 🔴 | swipe display drawer with flowing & bouncing effects. |
 | [team-supercharge/ShimmerLayout](https://github.com/team-supercharge/ShimmerLayout) | 2,501 | 🔴 | DEPRECATED - Memory efficient shimmering effect for Android applications by Supercharge. |
-| [skydoves/TransformationLayout](https://github.com/skydoves/TransformationLayout) | 2,423 | 🟡 | 🌠 Transform between two Views, Activities, and Fragments, or a View to a Fragment with container transform animations fo... |
+| [skydoves/TransformationLayout](https://github.com/skydoves/TransformationLayout) | 2,422 | 🟡 | 🌠 Transform between two Views, Activities, and Fragments, or a View to a Fragment with container transform animations fo... |
 | [elevenetc/TextSurface](https://github.com/elevenetc/TextSurface) | 2,357 | 🔴 | A little animation framework which could help you to show message in a nice looking way |
 | [faruktoptas/FancyShowCaseView](https://github.com/faruktoptas/FancyShowCaseView) | 1,995 | 🔴 | An easy-to-use customisable show case view with circular reveal animation. |
 | [nikhilpanju/FabFilter](https://github.com/nikhilpanju/FabFilter) | 1,686 | 🔴 | Android app to showcase complex UI/Animations with and without MotionLayout |
@@ -61,84 +61,84 @@
 
 | Repository | ⭐ Stars | Trạng thái | Mô tả |
 |---|---:|---:|---|
-| [gkd-kit/gkd](https://github.com/gkd-kit/gkd) | 46,497 | 🟢 | 基于无障碍，高级选择器，订阅规则的自定义屏幕点击安卓应用 \| An Android APP with custom screen tapping based on Accessibility, Advanced Selectors, and... |
-| [komi-store/komi-store](https://github.com/komi-store/komi-store) | 25,158 | 🟢 | 🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo — browse, discover, and install a... |
-| [open-ani/animeko](https://github.com/open-ani/animeko) | 22,627 | 🟢 | 集找番、追番、看番的一站式弹幕追番平台，云收藏同步 (Bangumi)，离线缓存，BitTorrent，弹幕云过滤。100% Kotlin/Compose Multiplatform |
+| [gkd-kit/gkd](https://github.com/gkd-kit/gkd) | 46,535 | 🟢 | 基于无障碍，高级选择器，订阅规则的自定义屏幕点击安卓应用 \| An Android APP with custom screen tapping based on Accessibility, Advanced Selectors, and... |
+| [komi-store/komi-store](https://github.com/komi-store/komi-store) | 25,296 | 🟢 | 🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo — browse, discover, and install a... |
+| [open-ani/animeko](https://github.com/open-ani/animeko) | 22,651 | 🟢 | 集找番、追番、看番的一站式弹幕追番平台，云收藏同步 (Bangumi)，离线缓存，BitTorrent，弹幕云过滤。100% Kotlin/Compose Multiplatform |
 | [chrisbanes/tivi](https://github.com/chrisbanes/tivi) | 6,704 | ⚫ | Tivi is a TV show tracking Android app, which connects to trakt.tv |
-| [Kyant0/AndroidLiquidGlass](https://github.com/Kyant0/AndroidLiquidGlass) | 5,165 | 🟢 | Compose Multiplatform Liquid Glass effect |
-| [mikepenz/AboutLibraries](https://github.com/mikepenz/AboutLibraries) | 4,531 | 🟢 | AboutLibraries automatically collects all dependencies and licenses of any gradle project (Kotlin MultiPlatform), and pr... |
+| [Kyant0/AndroidLiquidGlass](https://github.com/Kyant0/AndroidLiquidGlass) | 5,180 | 🟢 | Compose Multiplatform Liquid Glass effect |
+| [mikepenz/AboutLibraries](https://github.com/mikepenz/AboutLibraries) | 4,532 | 🟢 | AboutLibraries automatically collects all dependencies and licenses of any gradle project (Kotlin MultiPlatform), and pr... |
 | [skydoves/Balloon](https://github.com/skydoves/Balloon) | 4,019 | 🟢 | :balloon: Modernized and sophisticated tooltips, fully customizable with an arrow and animations for Compose and Kotlin ... |
-| [joreilly/PeopleInSpace](https://github.com/joreilly/PeopleInSpace) | 3,448 | 🟢 | Kotlin Multiplatform sample with SwiftUI, Jetpack Compose, Compose for Wear, Compose for Desktop, and Compose for Web cl... |
-| [maxrave-dev/kotlin-footguns](https://github.com/maxrave-dev/kotlin-footguns) | 3,418 | 🟢 | Battle-tested agent skills mapping the footguns of Kotlin, Compose Multiplatform and the desktop JVM — mined from a prod... |
-| [patrykandpatrick/vico](https://github.com/patrykandpatrick/vico) | 3,217 | 🟢 | A powerful and extensible chart library for Compose Multiplatform. |
+| [maxrave-dev/kotlin-footguns](https://github.com/maxrave-dev/kotlin-footguns) | 3,456 | 🟢 | Battle-tested agent skills mapping the footguns of Kotlin, Compose Multiplatform and the desktop JVM — mined from a prod... |
+| [joreilly/PeopleInSpace](https://github.com/joreilly/PeopleInSpace) | 3,447 | 🟢 | Kotlin Multiplatform sample with SwiftUI, Jetpack Compose, Compose for Wear, Compose for Desktop, and Compose for Web cl... |
+| [patrykandpatrick/vico](https://github.com/patrykandpatrick/vico) | 3,219 | 🟢 | A powerful and extensible chart library for Compose Multiplatform. |
 | [adrielcafe/voyager](https://github.com/adrielcafe/voyager) | 3,090 | 🟡 | 🛸 A pragmatic navigation library for Compose Multiplatform |
 
 ## Image & Media
 
 | Repository | ⭐ Stars | Trạng thái | Mô tả |
 |---|---:|---:|---|
-| [zhihu/Matisse](https://github.com/zhihu/Matisse) | 12,481 | 🔴 | :fireworks: A well-designed local image and video selector for Android |
+| [zhihu/Matisse](https://github.com/zhihu/Matisse) | 12,480 | 🔴 | :fireworks: A well-designed local image and video selector for Android |
 | [wasabeef/glide-transformations](https://github.com/wasabeef/glide-transformations) | 9,856 | 🔴 | An Android transformation library providing a variety of image transformations for Glide. |
 | [davemorrissey/subsampling-scale-image-view](https://github.com/davemorrissey/subsampling-scale-image-view) | 8,006 | 🔴 | Android library (AAR). Highly configurable, easily extendable deep zoom view for displaying huge images without loss of ... |
 | [zetbaitsu/Compressor](https://github.com/zetbaitsu/Compressor) | 7,231 | 🟡 | An android image compression library. |
 | [wasabeef/Blurry](https://github.com/wasabeef/Blurry) | 5,640 | 🔴 | Blurry is an easy blur library for Android |
 | [CameraKit/camerakit-android](https://github.com/CameraKit/camerakit-android) | 5,392 | 🔴 | Library for Android Camera 1 and 2 APIs. Massively increase stability and reliability of photo and video capture on all ... |
-| [natario1/CameraView](https://github.com/natario1/CameraView) | 5,133 | 🔴 | 📸 A well documented, high-level Android interface that makes capturing pictures and videos easy, addressing all of the c... |
+| [natario1/CameraView](https://github.com/natario1/CameraView) | 5,134 | 🔴 | 📸 A well documented, high-level Android interface that makes capturing pictures and videos easy, addressing all of the c... |
 | [begeekmyfriend/yasea](https://github.com/begeekmyfriend/yasea) | 4,944 | 🟡 | RTMP live streaming client for Android |
 | [jdamcd/android-crop](https://github.com/jdamcd/android-crop) | 4,498 | ⚫ | Android library project for cropping images |
 | [donkingliang/ConsecutiveScroller](https://github.com/donkingliang/ConsecutiveScroller) | 2,893 | 🔴 | ConsecutiveScrollerLayout是Android下支持多个滑动布局(RecyclerView、WebView、ScrollView等)和普通控件(TextView、ImageView、LinearLayou、自定义View... |
-| [skydoves/ColorPickerView](https://github.com/skydoves/ColorPickerView) | 1,713 | 🟢 | 🎨 Android colorpicker for getting colors from any images by tapping on the desired color. |
+| [skydoves/ColorPickerView](https://github.com/skydoves/ColorPickerView) | 1,712 | 🟢 | 🎨 Android colorpicker for getting colors from any images by tapping on the desired color. |
 | [jrvansuita/MaterialAbout](https://github.com/jrvansuita/MaterialAbout) | 1,511 | 🟢 | 🔖 It's a material-design about screen to use on your Android apps. A developer profile and application information easy ... |
 
 ## Jetpack Compose
 
 | Repository | ⭐ Stars | Trạng thái | Mô tả |
 |---|---:|---:|---|
-| [JunkFood02/Seal](https://github.com/JunkFood02/Seal) | 31,701 | 🟢 | 🦭 Video/Audio Downloader for Android, based on yt-dlp |
-| [ReVanced/revanced-manager](https://github.com/ReVanced/revanced-manager) | 30,469 | 🟢 | 💊 Application to use ReVanced on Android  |
-| [android/compose-samples](https://github.com/android/compose-samples) | 23,614 | 🟢 | Official Jetpack Compose samples. |
-| [android/nowinandroid](https://github.com/android/nowinandroid) | 22,210 | 🟢 | A fully functional Android app built entirely with Kotlin and Jetpack Compose |
-| [a2ui-project/a2ui](https://github.com/a2ui-project/a2ui) | 19,855 | 🟢 | Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angu... |
-| [T8RIN/ImageToolbox](https://github.com/T8RIN/ImageToolbox) | 16,106 | 🟢 | 🖼️ Image Toolbox is a powerful app for advanced image manipulation. It offers dozens of features, from basic tools like ... |
-| [wangzan101/Mika](https://github.com/wangzan101/Mika) | 11,583 | 🟢 | An on-device AI agent for Android that operates apps and the web to get things done for you. |
-| [thtbee/nectarlink](https://github.com/thtbee/nectarlink) | 10,043 | 🟢 | Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account. |
-| [rikkahub/rikkahub](https://github.com/rikkahub/rikkahub) | 9,606 | 🟢 | RikkaHub is an Android APP that supports for multiple LLM providers. |
-| [rukamori/ArchiveTune](https://github.com/rukamori/ArchiveTune) | 9,518 | 🟢 | 🌸 The Cutest Music Player With Support Local File and Youtube Music for Android! |
+| [JunkFood02/Seal](https://github.com/JunkFood02/Seal) | 31,725 | 🟢 | 🦭 Video/Audio Downloader for Android, based on yt-dlp |
+| [ReVanced/revanced-manager](https://github.com/ReVanced/revanced-manager) | 30,480 | 🟢 | 💊 Application to use ReVanced on Android  |
+| [android/compose-samples](https://github.com/android/compose-samples) | 23,613 | 🟢 | Official Jetpack Compose samples. |
+| [android/nowinandroid](https://github.com/android/nowinandroid) | 22,215 | 🟢 | A fully functional Android app built entirely with Kotlin and Jetpack Compose |
+| [a2ui-project/a2ui](https://github.com/a2ui-project/a2ui) | 19,884 | 🟢 | Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angu... |
+| [T8RIN/ImageToolbox](https://github.com/T8RIN/ImageToolbox) | 16,122 | 🟢 | 🖼️ Image Toolbox is a powerful app for advanced image manipulation. It offers dozens of features, from basic tools like ... |
+| [wangzan101/Mika](https://github.com/wangzan101/Mika) | 11,652 | 🟢 | An on-device AI agent for Android that operates apps and the web to get things done for you. |
+| [thtbee/nectarlink](https://github.com/thtbee/nectarlink) | 10,143 | 🟢 | Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account. |
+| [rikkahub/rikkahub](https://github.com/rikkahub/rikkahub) | 9,628 | 🟢 | RikkaHub is an Android APP that supports for multiple LLM providers. |
+| [rukamori/ArchiveTune](https://github.com/rukamori/ArchiveTune) | 9,546 | 🟢 | 🌸 The Cutest Music Player With Support Local File and Youtube Music for Android! |
 | [vfsfitvnm/ViMusic](https://github.com/vfsfitvnm/ViMusic) | 9,466 | ⚫ | An Android application for streaming music from YouTube Music |
 | [google/accompanist](https://github.com/google/accompanist) | 7,867 | 🔴 | A collection of extension libraries for Jetpack Compose |
-| [skydoves/android-developer-roadmap](https://github.com/skydoves/android-developer-roadmap) | 7,805 | 🟡 |  🗺 The Android Developer Roadmap offers comprehensive learning paths to help you understand Android ecosystems. |
-| [plainhub/plain-app](https://github.com/plainhub/plain-app) | 7,406 | 🟢 | 🔥 PlainApp is an open-source app that lets you securely manage your phone from a web browser. Access files, media, conta... |
-| [Gurupreet/ComposeCookBook](https://github.com/Gurupreet/ComposeCookBook) | 6,897 | 🟢 | A Collection on all Jetpack compose UI elements, Layouts, Widgets and Demo screens to see it's potential |
-| [MM2-0/Kvaesitso](https://github.com/MM2-0/Kvaesitso) | 5,519 | 🟢 | A search-focused Android launcher |
-| [OuterTune/OuterTune](https://github.com/OuterTune/OuterTune) | 5,485 | 🟢 | A Material 3 Music Player for Android with local file & YouTube Music support. Forked from InnerTune |
+| [skydoves/android-developer-roadmap](https://github.com/skydoves/android-developer-roadmap) | 7,804 | 🟡 |  🗺 The Android Developer Roadmap offers comprehensive learning paths to help you understand Android ecosystems. |
+| [plainhub/plain-app](https://github.com/plainhub/plain-app) | 7,408 | 🟢 | 🔥 PlainApp is an open-source app that lets you securely manage your phone from a web browser. Access files, media, conta... |
+| [Gurupreet/ComposeCookBook](https://github.com/Gurupreet/ComposeCookBook) | 6,898 | 🟢 | A Collection on all Jetpack compose UI elements, Layouts, Widgets and Demo screens to see it's potential |
+| [MM2-0/Kvaesitso](https://github.com/MM2-0/Kvaesitso) | 5,520 | 🟢 | A search-focused Android launcher |
+| [OuterTune/OuterTune](https://github.com/OuterTune/OuterTune) | 5,483 | 🟢 | A Material 3 Music Player for Android with local file & YouTube Music support. Forked from InnerTune |
 | [mikepenz/Android-Iconics](https://github.com/mikepenz/Android-Iconics) | 5,275 | 🟢 | Android-Iconics - Use any icon font, or vector (.svg) as drawable in your application. |
-| [cwuom/NeriPlayer](https://github.com/cwuom/NeriPlayer) | 4,983 | 🟢 | A native Android audio player that combines multi-source streaming, local control, rich lyrics, and self-hosted sync. / ... |
-| [anilbeesetti/nextplayer](https://github.com/anilbeesetti/nextplayer) | 4,929 | 🟢 | An Android native video player |
-| [AhmadHassan-BTed/AhSilence](https://github.com/AhmadHassan-BTed/AhSilence) | 4,899 | 🟢 | An open-source Android Active Noise Cancellation (ANC) engine. Leveraging low-latency DSP to neutralize environmental hu... |
-| [AhmadHassan-BTed/MotionShot](https://github.com/AhmadHassan-BTed/MotionShot) | 4,586 | 🟢 | Camera app that freezes fast motion sequences into a single stroboscopic photo; powered by on-device computer vision, 2D... |
-| [jing332/tts-server-android](https://github.com/jing332/tts-server-android) | 4,576 | 🟢 | 这是一个Android系统TTS应用，内置微软演示接口，可自定义HTTP请求，可导入其他本地TTS引擎，以及根据中文双引号的简单旁白/对话识别朗读 ，还有自动重试，备用配置，文本替换等更多功能。 |
-| [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) | 4,301 | 🟢 | Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobil... |
-| [sameerasw/essentials](https://github.com/sameerasw/essentials) | 4,270 | 🟢 | Essential tools and mods for Android nerds |
-| [LUC4N3X/Levyra-deepsound](https://github.com/LUC4N3X/Levyra-deepsound) | 4,136 | 🟢 | Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discov... |
-| [rumboalla/apkupdater](https://github.com/rumboalla/apkupdater) | 4,117 | 🟡 | APKUpdater is an open source tool that simplifies the process of finding updates for your installed apps. |
-| [vipulasri/Timeline-View](https://github.com/vipulasri/Timeline-View) | 3,886 | 🔴 | Timeline View is a simple and highly customizable android library for creating shipment/order tracking, step progress in... |
+| [cwuom/NeriPlayer](https://github.com/cwuom/NeriPlayer) | 5,000 | 🟢 | A native Android audio player that combines multi-source streaming, local control, rich lyrics, and self-hosted sync. / ... |
+| [anilbeesetti/nextplayer](https://github.com/anilbeesetti/nextplayer) | 4,932 | 🟢 | An Android native video player |
+| [AhmadHassan-BTed/AhSilence](https://github.com/AhmadHassan-BTed/AhSilence) | 4,897 | 🟢 | An open-source Android Active Noise Cancellation (ANC) engine. Leveraging low-latency DSP to neutralize environmental hu... |
+| [AhmadHassan-BTed/MotionShot](https://github.com/AhmadHassan-BTed/MotionShot) | 4,585 | 🟢 | Camera app that freezes fast motion sequences into a single stroboscopic photo; powered by on-device computer vision, 2D... |
+| [jing332/tts-server-android](https://github.com/jing332/tts-server-android) | 4,582 | 🟢 | 这是一个Android系统TTS应用，内置微软演示接口，可自定义HTTP请求，可导入其他本地TTS引擎，以及根据中文双引号的简单旁白/对话识别朗读 ，还有自动重试，备用配置，文本替换等更多功能。 |
+| [erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything) | 4,523 | 🟢 | Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobil... |
+| [sameerasw/essentials](https://github.com/sameerasw/essentials) | 4,281 | 🟢 | Essential tools and mods for Android nerds |
+| [LUC4N3X/Levyra-deepsound](https://github.com/LUC4N3X/Levyra-deepsound) | 4,145 | 🟢 | Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discov... |
+| [rumboalla/apkupdater](https://github.com/rumboalla/apkupdater) | 4,119 | 🟡 | APKUpdater is an open source tool that simplifies the process of finding updates for your installed apps. |
+| [vipulasri/Timeline-View](https://github.com/vipulasri/Timeline-View) | 3,885 | 🔴 | Timeline View is a simple and highly customizable android library for creating shipment/order tracking, step progress in... |
 | [SmartToolFactory/Jetpack-Compose-Tutorials](https://github.com/SmartToolFactory/Jetpack-Compose-Tutorials) | 3,657 | 🟢 | 🚀🧨📝 Series of Tutorials to learn about Jetpack Compose with subjects Material Widgets, Layout, SubcomposeLayout, custom ... |
 | [Foso/Jetpack-Compose-Playground](https://github.com/Foso/Jetpack-Compose-Playground) | 3,648 | 🟡 | Community-driven collection of Jetpack Compose example code and tutorials :rocket:  https://foso.github.io/compose |
 | [tommybuonomo/dotsindicator](https://github.com/tommybuonomo/dotsindicator) | 3,605 | 🟢 | Dots indicators for Android ViewPager and Compose |
-| [AhmadHassan-BTed/Parchment](https://github.com/AhmadHassan-BTed/Parchment) | 3,575 | 🟢 | A soulful, production-grade PDF reader for Android featuring a "Warm Paper" aesthetic, gesture-driven interface, and a h... |
-| [wgtunnel/android](https://github.com/wgtunnel/android) | 3,479 | 🟢 | An advanced, open-source client for WireGuard and AmneziaWG on Android. |
+| [AhmadHassan-BTed/Parchment](https://github.com/AhmadHassan-BTed/Parchment) | 3,574 | 🟢 | A soulful, production-grade PDF reader for Android featuring a "Warm Paper" aesthetic, gesture-driven interface, and a h... |
+| [wgtunnel/android](https://github.com/wgtunnel/android) | 3,482 | 🟢 | An advanced, open-source client for WireGuard and AmneziaWG on Android. |
 | [vinaygaba/Learn-Jetpack-Compose-By-Example](https://github.com/vinaygaba/Learn-Jetpack-Compose-By-Example) | 3,438 | 🔴 | 🚀 This project contains various examples that show how you would do things the "Jetpack Compose" way |
+| [PaulWoitaschek/Voice](https://github.com/PaulWoitaschek/Voice) | 3,412 | 🟢 | A clean user focused audiobook player for Android |
 | [Tornaco/Thanox](https://github.com/Tornaco/Thanox) | 3,412 | 🟢 | I am thanos! 😈 👌 |
-| [PaulWoitaschek/Voice](https://github.com/PaulWoitaschek/Voice) | 3,405 | 🟢 | A clean user focused audiobook player for Android |
-| [DanielMartinus/Konfetti](https://github.com/DanielMartinus/Konfetti) | 3,392 | 🟢 | Celebrate more with this lightweight confetti particle system 🎊 |
+| [DanielMartinus/Konfetti](https://github.com/DanielMartinus/Konfetti) | 3,393 | 🟢 | Celebrate more with this lightweight confetti particle system 🎊 |
 | [raamcosta/compose-destinations](https://github.com/raamcosta/compose-destinations) | 3,384 | 🔴 | Annotation processing library for type-safe Jetpack Compose navigation with no boilerplate. |
-| [Cyletix/CyIME](https://github.com/Cyletix/CyIME) | 3,267 | 🟢 | CyIME 输入法：Android 中文输入法（Rime），26 键/九键/双拼/五笔/手写/离线语音/字幕模式。致力于做出世界上最好的输入法 \| Chinese keyboard for Android |
-| [spacecowboy/Feeder](https://github.com/spacecowboy/Feeder) | 3,190 | 🟢 | Android feed reader app |
+| [Cyletix/CyIME](https://github.com/Cyletix/CyIME) | 3,321 | 🟢 | CyIME 输入法：Android 中文输入法（Rime），26 键/九键/双拼/五笔/手写/离线语音/字幕模式。致力于做出世界上最好的输入法 \| Chinese keyboard for Android |
+| [spacecowboy/Feeder](https://github.com/spacecowboy/Feeder) | 3,191 | 🟢 | Android feed reader app |
 | [Ivy-Apps/ivy-wallet](https://github.com/Ivy-Apps/ivy-wallet) | 3,185 | ⚫ | Ivy Wallet is an open-source money manager app for Android, no longer maintained. You can fork the code or download the ... |
 | [evrencoskun/TableView](https://github.com/evrencoskun/TableView) | 3,177 | 🔴 | TableView is a powerful Android library for displaying complex data structures and rendering tabular data composed of ro... |
-| [IacobIonut01/ReFra](https://github.com/IacobIonut01/ReFra) | 3,133 | 🟢 | Media Gallery app for Android made with Jetpack Compose |
-| [pass-with-high-score/blockads-android](https://github.com/pass-with-high-score/blockads-android) | 3,070 | 🟢 | Block ads system-wide on Android using local VPN-based DNS filtering. No root needed. No data collection. |
-| [MuwMx/YumaPlayer](https://github.com/MuwMx/YumaPlayer) | 1,584 | 🟢 | 🎵 Hybrid music client for Android: Spotify discovery & UI + YouTube Music library + Hi-Res Lossless (FLAC) streaming wit... |
+| [IacobIonut01/ReFra](https://github.com/IacobIonut01/ReFra) | 3,135 | 🟢 | Media Gallery app for Android made with Jetpack Compose |
+| [pass-with-high-score/blockads-android](https://github.com/pass-with-high-score/blockads-android) | 3,077 | 🟢 | Block ads system-wide on Android using local VPN-based DNS filtering. No root needed. No data collection. |
+| [MuwMx/YumaPlayer](https://github.com/MuwMx/YumaPlayer) | 1,593 | 🟢 | 🎵 Hybrid music client for Android: Spotify discovery & UI + YouTube Music library + Hi-Res Lossless (FLAC) streaming wit... |
 | [androiddevnotes/awesome-jetpack-compose-learning-resources](https://github.com/androiddevnotes/awesome-jetpack-compose-learning-resources) | 1,528 | 🔴 | 👓 A continuously updated list of learning Jetpack Compose for Android apps. |
 | [leinardi/FloatingActionButtonSpeedDial](https://github.com/leinardi/FloatingActionButtonSpeedDial) | 1,473 | 🔴 | A Floating Action Button Speed Dial implementation for Android that follows the Material Design specification (https://m... |
 | [BathWarmth/EnFloatingView](https://github.com/BathWarmth/EnFloatingView) | 1,220 | 🟢 | 🔥应用内悬浮窗，无需一切权限，适配所有ROM和厂商，no permission floating view. |
@@ -152,15 +152,15 @@
 | Repository | ⭐ Stars | Trạng thái | Mô tả |
 |---|---:|---:|---|
 | [mikepenz/MaterialDrawer](https://github.com/mikepenz/MaterialDrawer) | 11,647 | 🟢 | The flexible, easy to use, all in one drawer library for your Android project. Now brand new with material 2 design. |
-| [ksoichiro/Android-ObservableScrollView](https://github.com/ksoichiro/Android-ObservableScrollView) | 9,599 | 🔴 | Android library to observe scroll events on scrollable views. |
+| [ksoichiro/Android-ObservableScrollView](https://github.com/ksoichiro/Android-ObservableScrollView) | 9,598 | 🔴 | Android library to observe scroll events on scrollable views. |
 | [Bearded-Hen/Android-Bootstrap](https://github.com/Bearded-Hen/Android-Bootstrap) | 7,210 | 🔴 | Bootstrap style widgets for Android, with Glyph Icons |
-| [Tapadoo/Alerter](https://github.com/Tapadoo/Alerter) | 5,502 | 🔴 | An Android Alerting Library |
+| [Tapadoo/Alerter](https://github.com/Tapadoo/Alerter) | 5,501 | 🔴 | An Android Alerting Library |
 | [xuexiangjys/XUI](https://github.com/xuexiangjys/XUI) | 5,072 | 🔴 | 💍A simple and elegant Android native UI framework, free your hands! (一个简洁而优雅的Android原生UI框架，解放你的双手！) |
-| [nisrulz/android-tips-tricks](https://github.com/nisrulz/android-tips-tricks) | 4,745 | 🟢 | :ballot_box_with_check: [Cheatsheet] Tips and tricks for Android Development |
+| [nisrulz/android-tips-tricks](https://github.com/nisrulz/android-tips-tricks) | 4,744 | 🟢 | :ballot_box_with_check: [Cheatsheet] Tips and tricks for Android Development |
 | [wdullaer/MaterialDateTimePicker](https://github.com/wdullaer/MaterialDateTimePicker) | 4,613 | 🔴 | Pick a date or time on Android in style |
 | [Ashok-Varma/BottomNavigation](https://github.com/Ashok-Varma/BottomNavigation) | 4,342 | 🔴 | This Library helps users to use Bottom Navigation Bar (A new pattern from google) with ease and allows ton of customizat... |
 | [bilibili/MagicaSakura](https://github.com/bilibili/MagicaSakura) | 3,512 | 🔴 | MagicaSakura 是 Android 多主题框架。~ is an Android multi theme library which supporting both daily colorful theme and night th... |
-| [airbnb/paris](https://github.com/airbnb/paris) | 1,907 | 🔴 | Define and apply styles to Android views programmatically |
+| [airbnb/paris](https://github.com/airbnb/paris) | 1,906 | 🔴 | Define and apply styles to Android views programmatically |
 | [gauravk95/bubble-navigation](https://github.com/gauravk95/bubble-navigation) | 1,794 | 🔴 | 🎉 [Android Library] A light-weight library to easily make beautiful Navigation Bar with ton of 🎨 customization option. |
 | [cortinico/slidetoact](https://github.com/cortinico/slidetoact) | 1,228 | 🟢 | A simple 'Slide to Unlock' Material widget for Android, written in Kotlin 📱🎨🦄 |
 
@@ -168,22 +168,22 @@
 
 | Repository | ⭐ Stars | Trạng thái | Mô tả |
 |---|---:|---:|---|
-| [Tencent/QMUI_Android](https://github.com/Tencent/QMUI_Android) | 14,473 | 🔴 | 提高 Android UI 开发效率的 UI 库 |
-| [JStumpp/awesome-android](https://github.com/JStumpp/awesome-android) | 12,542 | 🟢 | A curated list of awesome Android packages and resources. |
-| [JessYanCoding/MVPArms](https://github.com/JessYanCoding/MVPArms) | 10,220 | 🟢 | ⚔️ A common architecture for Android applications developing based on MVP, integrates many open source projects, to make... |
+| [Tencent/QMUI_Android](https://github.com/Tencent/QMUI_Android) | 14,472 | 🔴 | 提高 Android UI 开发效率的 UI 库 |
+| [JStumpp/awesome-android](https://github.com/JStumpp/awesome-android) | 12,548 | 🟢 | A curated list of awesome Android packages and resources. |
+| [JessYanCoding/MVPArms](https://github.com/JessYanCoding/MVPArms) | 10,219 | 🟢 | ⚔️ A common architecture for Android applications developing based on MVP, integrates many open source projects, to make... |
 | [googlesamples/easypermissions](https://github.com/googlesamples/easypermissions) | 9,848 | ⚫ | Simplify Android M system permissions |
-| [aritraroy/UltimateAndroidReference](https://github.com/aritraroy/UltimateAndroidReference) | 8,062 | 🔴 | :rocket: Ultimate Android Reference - Your Road to Become a Better Android Developer |
+| [aritraroy/UltimateAndroidReference](https://github.com/aritraroy/UltimateAndroidReference) | 8,060 | 🔴 | :rocket: Ultimate Android Reference - Your Road to Become a Better Android Developer |
 | [wasabeef/richeditor-android](https://github.com/wasabeef/richeditor-android) | 6,343 | 🔴 | RichEditor for Android is a beautiful Rich Text WYSIWYG Editor for Android. |
-| [amitshekhariitbhu/Fast-Android-Networking](https://github.com/amitshekhariitbhu/Fast-Android-Networking) | 5,948 | 🟡 | 🚀 A Complete Fast Android Networking Library that also supports HTTP/2 🚀 |
+| [amitshekhariitbhu/Fast-Android-Networking](https://github.com/amitshekhariitbhu/Fast-Android-Networking) | 5,949 | 🟡 | 🚀 A Complete Fast Android Networking Library that also supports HTTP/2 🚀 |
 | [journeyapps/zxing-android-embedded](https://github.com/journeyapps/zxing-android-embedded) | 5,934 | 🔴 | Barcode scanner library for Android, based on the ZXing decoder |
-| [opendigg/awesome-github-android-ui](https://github.com/opendigg/awesome-github-android-ui) | 5,797 | 🔴 | 安卓UI相关开源项目库汇总  |
+| [opendigg/awesome-github-android-ui](https://github.com/opendigg/awesome-github-android-ui) | 5,799 | 🔴 | 安卓UI相关开源项目库汇总  |
 | [drakeet/MultiType](https://github.com/drakeet/MultiType) | 5,739 | 🔴 | Flexible multiple types for Android RecyclerView. |
 | [huangyanbin/smartTable](https://github.com/huangyanbin/smartTable) | 5,220 | 🔴 | 一款android自动生成表格框架---An Android automatically generated table framework |
-| [Karumi/Dexter](https://github.com/Karumi/Dexter) | 5,176 | ⚫ | Android library that simplifies the process of requesting permissions at runtime. |
+| [Karumi/Dexter](https://github.com/Karumi/Dexter) | 5,175 | ⚫ | Android library that simplifies the process of requesting permissions at runtime. |
 | [ChuckerTeam/chucker](https://github.com/ChuckerTeam/chucker) | 4,598 | 🟢 | 🔎 An HTTP inspector for Android & OkHTTP (like Charles but on device) |
 | [mikepenz/FastAdapter](https://github.com/mikepenz/FastAdapter) | 3,877 | ⚫ | The bullet proof, fast and easy to use adapter library, which minimizes developing time to a fraction... |
 | [stfalcon-studio/ChatKit](https://github.com/stfalcon-studio/ChatKit) | 3,719 | 🔴 | Android library. Flexible components for chat UI implementation with flexible possibilities for styling, customizing and... |
-| [TakuSemba/Spotlight](https://github.com/TakuSemba/Spotlight) | 3,667 | 🔴 | Android Library that lights items for tutorials or walk-throughs etc... |
+| [TakuSemba/Spotlight](https://github.com/TakuSemba/Spotlight) | 3,666 | 🔴 | Android Library that lights items for tutorials or walk-throughs etc... |
 | [KunMinX/Linkage-RecyclerView](https://github.com/KunMinX/Linkage-RecyclerView) | 3,634 | 🔴 | 即使不用饿了么订餐，也请务必收藏好该库！🔥  一行代码即可接入，二级联动订餐列表。 |
 | [dariuszseweryn/RxAndroidBle](https://github.com/dariuszseweryn/RxAndroidBle) | 3,537 | 🔴 | An Android Bluetooth Low Energy (BLE) Library with RxJava3 interface |
 | [nytimes/Store](https://github.com/nytimes/Store) | 3,492 | ⚫ | Android Library for Async Data Loading and Caching |
@@ -198,12 +198,12 @@
 
 | Repository | ⭐ Stars | Trạng thái | Mô tả |
 |---|---:|---:|---|
-| [scwang90/SmartRefreshLayout](https://github.com/scwang90/SmartRefreshLayout) | 25,071 | 🔴 | 🔥下拉刷新、上拉加载、二级刷新、淘宝二楼、RefreshLayout、OverScroll，Android智能下拉刷新框架，支持越界回弹、越界拖动，具有极强的扩展性，集成了几十种炫酷的Header和 Footer。 |
-| [google/flexbox-layout](https://github.com/google/flexbox-layout) | 18,262 | ⚫ | Flexbox for Android  |
+| [scwang90/SmartRefreshLayout](https://github.com/scwang90/SmartRefreshLayout) | 25,070 | 🔴 | 🔥下拉刷新、上拉加载、二级刷新、淘宝二楼、RefreshLayout、OverScroll，Android智能下拉刷新框架，支持越界回弹、越界拖动，具有极强的扩展性，集成了几十种炫酷的Header和 Footer。 |
+| [google/flexbox-layout](https://github.com/google/flexbox-layout) | 18,261 | ⚫ | Flexbox for Android  |
 | [diogobernardino/williamchart](https://github.com/diogobernardino/williamchart) | 5,085 | 🔴 | Android Library to rapidly develop attractive and insightful charts in android applications. |
 | [hugeterry/CoordinatorTabLayout](https://github.com/hugeterry/CoordinatorTabLayout) | 4,169 | 🔴 | Combination of TabLayout and CoordinatorLayout./TabLayout和CoordinatorLayout相结合的折叠控件 |
 | [CameraKit/blurkit-android](https://github.com/CameraKit/blurkit-android) | 3,749 | 🔴 | The missing Android blurring library. Fast blur-behind layout that parallels iOS. |
-| [yarolegovich/SlidingRootNav](https://github.com/yarolegovich/SlidingRootNav) | 3,027 | 🔴 | DrawerLayout-like ViewGroup, where a "drawer" is hidden under the content view, which can be shifted to make the drawer ... |
+| [yarolegovich/SlidingRootNav](https://github.com/yarolegovich/SlidingRootNav) | 3,026 | 🔴 | DrawerLayout-like ViewGroup, where a "drawer" is hidden under the content view, which can be shifted to make the drawer ... |
 | [AnyChart/AnyChart-Android](https://github.com/AnyChart/AnyChart-Android) | 2,372 | 🟢 | AnyChart Android Chart is an amazing data visualization library for easily creating interactive charts in Android apps. ... |
 | [liaoinstan/SpringView](https://github.com/liaoinstan/SpringView) | 1,912 | 🔴 | 🔥 A custom view pull to refresh,support ScrollView,ListView,RecyclerView,WebView and all another views, easy to use |
 
